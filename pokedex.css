@@ -6,6 +6,9 @@
 }
 
 body{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1f9dtaEsnIvOkJRtSruXr4rIOfe6bRd0DQ2OzI7faQw&s=10");
+    background-repeat: no-repeat;
+    background-size: cover;
     background-color: #f0f2f5;
     display: flex;
     justify-content: center;
@@ -40,7 +43,7 @@ body{
     outline: none;
 }
 
-#btn-pesquisa{
+#btn-pesquisar{
     padding: 10px 20px;
     background-color: #3b4cca;
     color: white;
